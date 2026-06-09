@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>CV - Daniel Alejandro Silva Rojas</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 18mm 15mm;
+            background-color: #ffffff;
+            @bottom-right {
+                content: "Pág " counter(page) " de " counter(pages);
+                font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+                font-size: 8pt;
+                color: #888888;
+            }
+        }
+        
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            font-size: 10pt;
+            line-height: 1.4;
+            color: #2c3e50;
+            background-color: #ffffff;
+        }
+
+        /* Header Layout using Table for precise PDF rendering without flex */
+        .header-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 25px;
+        }
+
+        .header-left {
+            vertical-align: bottom;
+        }
+
+        .header-right {
+            text-align: right;
+            vertical-align: bottom;
+            font-size: 9pt;
+            color: #5a6c7d;
+            line-height: 1.5;
+        }
+
+        h1 {
+            font-size: 24pt;
+            font-weight: 700;
+            color: #1a2a3a;
+            margin: 0 0 4px 0;
+            letter-spacing: -0.5px;
+        }
+
+        .subtitle {
+            font-size: 13pt;
+            font-weight: 500;
+            color: #34495e;
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .section-title {
+            font-size: 12pt;
+            font-weight: 700;
+            color: #1a2a3a;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin: 20px 0 8px 0;
+            padding-bottom: 4px;
+            border-bottom: 2px solid #34495e;
+            page-break-after: avoid;
+        }
+
+        p {
+            margin: 0 0 10px 0;
+            text-align: justify;
+        }
+
+        /* Experience & Education Structure */
+        .item-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 12px;
+            page-break-inside: avoid;
+        }
+
+        .item-header-left {
+            font-weight: 700;
+            font-size: 10.5pt;
+            color: #2c3e50;
+            text-align: left;
+        }
+
+        .item-header-right {
+            text-align: right;
+            font-size: 9.5pt;
+            color: #7f8c8d;
+            font-weight: 500;
+        }
+
+        .item-sub {
+            font-style: italic;
+            color: #5a6c7d;
+            margin: 2px 0 6px 0;
+            font-size: 9.5pt;
+        }
+
+        ul {
+            margin: 0 0 10px 0;
+            padding-left: 15px;
+        }
+
+        li {
+            margin-bottom: 4px;
+            text-align: justify;
+        }
+
+        /* Skills Layout */
+        .skills-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 10px;
+        }
+
+        .skills-table td {
+            padding: 4px 0;
+            vertical-align: top;
+        }
+
+        .skills-label {
+            font-weight: 700;
+            color: #2c3e50;
+            width: 22%;
+        }
+
+        .skills-value {
+            color: #455a64;
+            width: 78%;
+        }
+
+        .highlight {
+            font-weight: 600;
+            color: #1a2a3a;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- DATOS PERSONALES -->
+    <table class="header-table">
+        <tr>
+            <td class="header-left">
+                <h1>Daniel Alejandro Silva Rojas</h1>
+                <div class="subtitle">Licenciado en Computación &amp; Desarrollador Full Stack</div>
+            </td>
+            <td class="header-right">
+                Caracas, Venezuela<br>
+                daniel.silva.rojas.dev@gmail.com<br>
+                github.com/danielsilvadev<br>
+                linkedin.com/in/danielsilvadev
+            </td>
+        </tr>
+    </table>
+
+    <!-- PERFIL PROFESIONAL -->
+    <div class="section-title">Perfil Profesional</div>
+    <p>
+        Licenciado en Computación y Desarrollador Full Stack con más de 4 años de experiencia especializada en el diseño, desarrollo y optimización de arquitecturas de software de alto rendimiento y sistemas críticos. Experiencia sólida implementando sistemas de recuperación aumentada por generación (<span class="highlight">RAG</span>), arquitecturas basadas en eventos en tiempo real mediante <span class="highlight">WebSockets</span> y servicios en la nube (<span class="highlight">AWS</span>). Capacidad demostrada para resolver problemas complejos de concurrencia, rendimiento y optimización matemática utilizando lenguajes de bajo y alto nivel.
+    </p>
+
+    <!-- COMPETENCIAS TÉCNICAS -->
+    <div class="section-title">Competencias Técnicas</div>
+    <table class="skills-table">
+        <tr>
+            <td class="skills-label">Lenguajes:</td>
+            <td class="skills-value">Rust, C++, Python, JavaScript (ES6+), TypeScript, SQL, HTML5, CSS3.</td>
+        </tr>
+        <tr>
+            <td class="skills-label">Frameworks &amp; Libs:</td>
+            <td class="skills-value">Node.js, Express, React, Bootstrap 5, FastAPI, Tokio (Rust), Rocket.</td>
+        </tr>
+        <tr>
+            <td class="skills-label">Cloud &amp; Infraestructura:</td>
+            <td class="skills-value">Amazon Web Services (AWS EC2, S3, RDS, Lambda), Docker, Git, GitHub Copilot.</td>
+        </tr>
+        <tr>
+            <td class="skills-label">Bases de Datos:</td>
+            <td class="skills-value">MySQL, PostgreSQL, Redis, MongoDB.</td>
+        </tr>
+        <tr>
+            <td class="skills-label">Especialidades:</td>
+            <td class="skills-value">Arquitecturas WebSockets, Sistemas RAG, Optimización de Rendimiento, Algoritmos de Interpolación.</td>
+        </tr>
+    </table>
+
+    <!-- EXPERIENCIA PROFESIONAL -->
+    <div class="section-title">Experiencia Profesional</div>
+
+    <table class="item-table">
+        <tr>
+            <td class="item-header-left">Desarrollador Full Stack &amp; Consultor de Software</td>
+            <td class="item-header-right">Enero 2022 — Presente</td>
+        </tr>
+    </table>
+    <div class="item-sub">Freelance / Proyectos Independientes — Caracas, Venezuela</div>
+    <ul>
+        <li>Diseño y despliegue de arquitecturas escalables backend utilizando <span class="highlight">Rust</span> y <span class="highlight">Node.js</span>, logrando una reducción del 40% en los tiempos de respuesta del servidor en sistemas de alta concurrencia.</li>
+        <li>Implementación avanzada de canales de comunicación bidireccional en tiempo real con <span class="highlight">WebSockets</span> para aplicaciones interactivas y tableros de control financieros.</li>
+        <li>Integración y tuning de sistemas de Inteligencia Artificial basados en <span class="highlight">RAG (Retrieval-Augmented Generation)</span> con Python, optimizando la precisión de las consultas sobre bases de conocimiento extensas.</li>
+        <li>Administración y despliegue de infraestructura en la nube utilizando servicios de <span class="highlight">AWS</span>, garantizando alta disponibilidad y esquemas eficientes de respaldo y bases de datos relacionales (MySQL/PostgreSQL).</li>
+    </ul>
+
+    <table class="item-table">
+        <tr>
+            <td class="item-header-left">Líder de Soporte Técnico y Mantenimiento de Laboratorio</td>
+            <td class="item-header-right">Febrero 2026 — Marzo 2026</td>
+        </tr>
+    </table>
+    <div class="item-sub">Proyecto de Servicio Comunitario (120 Horas) — Miranda, Venezuela</div>
+    <ul>
+        <li>Planificación y ejecución integral de un proyecto de modernización para el laboratorio tecnológico de una institución educativa, estructurado bajo metodologías de gestión de proyectos (Diagramas de Gantt).</li>
+        <li>Mantenimiento correctivo y preventivo de hardware y optimización de sistemas operativos en estaciones de trabajo del laboratorio.</li>
+        <li>Diseño e impartición de un programa intensivo de capacitación en Tecnologías de la Información (IT) para el personal académico y estudiantes.</li>
+    </ul>
+
+    <!-- PROYECTOS DESTACADOS -->
+    <div class="section-title">Proyectos Destacados</div>
+
+    <table class="item-table">
+        <tr>
+            <td class="item-header-left">System_Stabilitation_Interpolation</td>
+            <td class="item-header-right">Proyecto de Grado / Tesis</td>
+        </tr>
+    </table>
+    <div class="item-sub">Investigación y Desarrollo de Software Crítico</div>
+    <ul>
+        <li>Desarrollo de un sistema de estabilización de imágenes para dispositivos móviles utilizando modelos de <span class="highlight">Machine Learning</span> y algoritmos avanzados de interpolación matemática.</li>
+        <li>Diseño de una arquitectura de software de alto rendimiento optimizada para procesamiento en tiempo real, enfocada en la eficiencia en el uso de memoria y CPU.</li>
+        <li>Remoción de limitaciones numéricas y optimización de capas de precisión algorítmica para evitar errores de redondeo crítico en entornos de ejecución embebidos o de alta exigencia informática.</li>
+    </ul>
+
+    <!-- EDUCACIÓN -->
+    <div class="section-title">Educación</div>
+
+    <table class="item-table">
+        <tr>
+            <td class="item-header-left">Licenciatura en Computación</td>
+            <td class="item-header-right">Graduación: Abril 2026</td>
+        </tr>
+    </table>
+    <div class="item-sub">LUZ - IUTA — Venezuela</div>
+
+</body>
+</html>
